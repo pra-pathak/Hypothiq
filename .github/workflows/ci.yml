@@ -1,0 +1,31 @@
+name: Hypothiq
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.12.18"
+      - run: make setup migrate seed-demo schema
+      - run: git diff --exit-code -- data/manifests apps/web/openapi.json apps/web/lib/api
+      - run: make test eval-stats eval-advanced eval-uplift
+      - run: npm --prefix apps/web run build
+      - run: npx playwright install --with-deps chromium --only-shell
+        working-directory: apps/web
+      - run: make e2e
+      - run: npm --prefix apps/web audit --audit-level=high
+      - run: uv run --locked pip-audit --skip-editable
+      - run: docker run --rm -v "$PWD:/src:ro" zricethezav/gitleaks:v8.24.2 git /src --redact
+      - if: always()
+        run: docker compose down

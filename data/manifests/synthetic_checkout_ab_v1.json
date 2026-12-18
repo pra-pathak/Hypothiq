@@ -1,0 +1,35 @@
+{
+  "allowed_uses": {
+    "analyze": true,
+    "export": true,
+    "external_llm": false,
+    "train": true
+  },
+  "assignment_source": "generator",
+  "checksum_sha256": "0830f6bd4e634ce100ff646a577de5a909787be0f2a3a02e0db119c14ccfbdf2",
+  "collected_at": "2026-10-08T16:39:00Z",
+  "coverage_verified": true,
+  "dataset_name": "synthetic_checkout_ab_v1",
+  "evaluation_only": {
+    "assigned_b": 500,
+    "delta": 0.01,
+    "missing_b": 0,
+    "p_a": 0.1,
+    "p_b": 0.11,
+    "scenario": "ab"
+  },
+  "expected_allocation": {
+    "A": 0.5,
+    "B": 0.5
+  },
+  "generator_version": "v1",
+  "kind": "synthetic",
+  "license_or_permission": "fictional data",
+  "origin": "seeded_fixture",
+  "outcome_window_days": 7,
+  "provider": "Hypothiq",
+  "randomization_unit": "user",
+  "row_count": 1000,
+  "sampling": "shuffled fixed arm counts",
+  "seed": 42
+}

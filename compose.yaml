@@ -1,0 +1,17 @@
+name: hypothiq
+services:
+  db:
+    image: postgres:17-alpine@sha256:84962f84a57fd2e6333de040999ad81cb6497e10bbf428579955fec06c5db325
+    environment:
+      POSTGRES_USER: hypothiq
+      POSTGRES_DB: hypothiq
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Run make env}
+    ports: ["127.0.0.1:${HYPOTHIQ_DB_PORT:-56437}:5432"]
+    volumes: ["pgdata:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U hypothiq -d hypothiq"]
+      interval: 2s
+      retries: 30
+      timeout: 3s
+volumes:
+  pgdata:

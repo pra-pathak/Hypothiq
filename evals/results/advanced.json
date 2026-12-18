@@ -1,0 +1,64 @@
+{
+  "seed": 239,
+  "replications": 500,
+  "nominal": 0.95,
+  "mc_se": 0.009746794344808964,
+  "results": [
+    {
+      "method": "HC3",
+      "rho": 0,
+      "delta": 0,
+      "bias": 0.0021609094355664353,
+      "coverage": 0.96,
+      "variance_reduction": 0.00232628075770136
+    },
+    {
+      "method": "HC3",
+      "rho": 0,
+      "delta": 0.1,
+      "bias": 0.00073803312165166,
+      "coverage": 0.946,
+      "variance_reduction": -0.005002071073967329
+    },
+    {
+      "method": "HC3",
+      "rho": 0.7,
+      "delta": 0,
+      "bias": -0.0027935767180540367,
+      "coverage": 0.956,
+      "variance_reduction": 0.47831972741906237
+    },
+    {
+      "method": "HC3",
+      "rho": 0.7,
+      "delta": 0.1,
+      "bias": -7.812476446952821e-05,
+      "coverage": 0.958,
+      "variance_reduction": 0.47581645987779564
+    },
+    {
+      "method": "Beta",
+      "prior": 0.5,
+      "delta": 0,
+      "coverage": 0.94
+    },
+    {
+      "method": "Beta",
+      "prior": 0.5,
+      "delta": 0.04,
+      "coverage": 0.966
+    },
+    {
+      "method": "Beta",
+      "prior": 1,
+      "delta": 0,
+      "coverage": 0.938
+    },
+    {
+      "method": "Beta",
+      "prior": 1,
+      "delta": 0.04,
+      "coverage": 0.944
+    }
+  ]
+}

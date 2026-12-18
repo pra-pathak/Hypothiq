@@ -1,0 +1,50 @@
+[project]
+name="hypothiq"
+version="0.0.1"
+requires-python=">=3.12,<3.13"
+dependencies=[
+    "fastapi",
+    "uvicorn",
+    "alembic",
+    "psycopg[binary]",
+    "sqlalchemy",
+    "python-dotenv",
+    "hypothiq-stat-engine",
+    "numpy>=2.5.5",
+    "scipy>=1.18.1",
+    "statsmodels>=0.15.0",
+    "scikit-learn>=1.10.0",
+    "pyjwt[crypto]>=2.15.1",
+    "python-multipart>=0.0.36",
+]
+
+[tool.uv.sources]
+hypothiq-stat-engine={path="packages/stat_engine",editable=true}
+
+[dependency-groups]
+dev=[
+    "pytest",
+    "httpx",
+    "ruff",
+    "hypothesis",
+    "mypy",
+    "pip-audit",
+    "httpx2>=2.18.1",
+]
+
+[tool.pytest.ini_options]
+pythonpath=["."]
+addopts="--import-mode=importlib"
+
+[tool.ruff]
+line-length=100
+
+[tool.mypy]
+explicit_package_bases=true
+
+[[tool.mypy.overrides]]
+module=["scipy.*","statsmodels.*","stat_engine.*","sklearn.*"]
+ignore_missing_imports=true
+
+[tool.ruff.lint.flake8-bugbear]
+extend-immutable-calls=["fastapi.Depends","fastapi.Form","fastapi.Header"]

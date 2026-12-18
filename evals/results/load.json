@@ -1,0 +1,36 @@
+{
+  "cpu": "AMD64 Family 25 Model 116 Stepping 1, AuthenticAMD",
+  "logical_cpus": 16,
+  "python": "3.12.14",
+  "concurrency": 1,
+  "transport": "FastAPI TestClient + Docker PostgreSQL",
+  "runs": [
+    {
+      "n": 1000,
+      "seed": 42,
+      "enqueue_through_commit_seconds": 0.08505720001994632,
+      "p95_seconds": 0.020429299998795596,
+      "reads": 25,
+      "gate": "WAIT",
+      "hash": "68faab71c634c91e7dba3289abdfba229b5714d9b371e80053654e96aef62a29"
+    },
+    {
+      "n": 10000,
+      "seed": 42,
+      "enqueue_through_commit_seconds": 0.39432079999824055,
+      "p95_seconds": 0.020175279991235584,
+      "reads": 25,
+      "gate": "WAIT",
+      "hash": "420405bf0c275de2c494ad11d501b5abaeefd42ca421911afe317b46eba6014b"
+    },
+    {
+      "n": 100000,
+      "seed": 42,
+      "enqueue_through_commit_seconds": 4.62717240001075,
+      "p95_seconds": 0.07368995999568141,
+      "reads": 25,
+      "gate": "READY",
+      "hash": "64034a731fa156525c3f2c1bcadda69a52cfed814bdeb63385a21019666a7b68"
+    }
+  ]
+}

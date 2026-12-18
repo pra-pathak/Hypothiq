@@ -1,0 +1,3 @@
+Read docs/HYPOTHIQ_MASTER_PLAN.md completely, the ADR register and git status before editing. The plan governs scope and statistical contracts. Work one authorized milestone at a time. Record departures in docs/adr and actual checks and blockers in docs/evaluation_report.md. Never infer completed methods or measured impact from examples.
+
+Use uv and npm lockfiles. Keep statistical functions independent of HTTP and storage. Regenerate schema and manifests via Make. Run make test and make e2e against local Postgres. Keep synthetic labels, missing values and assignment denominators intact. No private inputs, remote models, paid services, deployment or push without owner authorization.
