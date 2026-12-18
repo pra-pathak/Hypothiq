@@ -1,0 +1,31 @@
+{
+  "seed": 7019,
+  "replications": 5000,
+  "metrics": {
+    "one_final_look": {
+      "fraction": 0.045,
+      "mc_se": 0.0029317230428538097
+    },
+    "any_of_twenty_looks": {
+      "fraction": 0.246,
+      "mc_se": 0.006090714243830521
+    },
+    "srm_detection_100": {
+      "fraction": 0.089,
+      "mc_se": 0.004026884651936283
+    },
+    "srm_detection_1000": {
+      "fraction": 0.9986,
+      "mc_se": 0.000528779727296718
+    },
+    "error_guardrail_pass_at_harm_margin": {
+      "fraction": 0.0506,
+      "mc_se": 0.0030996657884359083
+    },
+    "skewed_unequal_variance_welch_null": {
+      "fraction": 0.0502,
+      "mc_se": 0.003088040155179333
+    },
+    "welch_bias": 0.0008401231732478002
+  }
+}

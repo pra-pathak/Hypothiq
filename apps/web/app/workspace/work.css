@@ -1,0 +1,203 @@
+.work header > div,
+.desk {
+  width: min(94%, 1180px);
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.work header a {
+  font-weight: 600;
+  color: #4536bc;
+}
+.desk {
+  align-items: flex-start;
+  padding: 42px 0;
+  gap: 40px;
+}
+.work aside {
+  width: 230px;
+  flex-shrink: 0;
+}
+.work article {
+  min-width: 0;
+  flex: 1;
+}
+.work h1 {
+  font-size: 32px;
+  font-weight: 650;
+  letter-spacing: -1px;
+  margin: 6px 0;
+}
+.work h2 {
+  font-size: 21px;
+  font-weight: 600;
+}
+.work h3 {
+  font-weight: 600;
+  margin: 24px 0 12px;
+}
+.work p,
+.work small {
+  color: #53617a;
+  line-height: 1.6;
+}
+.work small {
+  font-weight: bold;
+  letter-spacing: 1px;
+  color: #5146d7;
+}
+.work .card {
+  border: 1px solid #dfe4ee;
+  background: white;
+  border-radius: 14px;
+  padding: 22px;
+  margin: 20px 0;
+}
+.work .fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.work label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 8px;
+}
+.work input:not([type="checkbox"]),
+.work select,
+.work textarea {
+  display: block;
+  width: 100%;
+  border: 1px solid #c8d0df;
+  border-radius: 7px;
+  padding: 10px;
+  background: #fbfcfe;
+  margin-top: 6px;
+  font-weight: 400;
+}
+.work button {
+  border-radius: 8px;
+  background: #4b40cf;
+  color: white;
+  padding: 10px 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin: 10px 6px 0 0;
+}
+.work button:disabled {
+  opacity: 0.5;
+}
+.work button:hover {
+  filter: brightness(0.9);
+}
+.work aside button {
+  width: 100%;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.work .plain,
+.work .chosen {
+  background: transparent;
+  color: #37435b;
+}
+.work .chosen {
+  background: #e5e5ff;
+  color: #382aa9;
+}
+.work pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-size: 13px;
+}
+.work [role="alert"] {
+  color: #983728;
+  background: #ffede8;
+  padding: 16px;
+}
+.work details {
+  padding: 0;
+}
+.work meter {
+  width: 48%;
+  margin: 0 10px;
+}
+@media (max-width: 760px) {
+  .desk {
+    display: block;
+    padding: 16px 0;
+  }
+  .work aside {
+    width: 100%;
+    margin-bottom: 24px;
+  }
+  .work .fields {
+    grid-template-columns: 1fr;
+  }
+  .work header span {
+    display: none;
+  }
+  .work h1 {
+    font-size: 26px;
+  }
+}
+.work .check {
+  display: grid;
+  grid-template-columns: 90px 1fr;
+  border-top: 1px solid #ebedf2;
+  padding: 12px 0;
+  font-size: 14px;
+}
+.check b {
+  color: #463ab1;
+}
+.work table {
+  width: 100%;
+  text-align: left;
+  margin: 18px 0;
+}
+.work td,
+.work th {
+  border-bottom: 1px solid #dde3ef;
+  padding: 8px 2px;
+}
+.whisker {
+  position: relative;
+  height: 44px;
+  margin-top: 12px;
+  background: linear-gradient(
+    to right,
+    transparent 49.8%,
+    #a4aec2 50%,
+    transparent 50.2%
+  );
+}
+.whisker i,
+.whisker b {
+  position: absolute;
+  top: 20px;
+  height: 4px;
+  background: #5747c8;
+}
+.whisker b {
+  width: 16px;
+  height: 16px;
+  margin: -6px;
+  border-radius: 100%;
+}
+.work section {
+  overflow-wrap: anywhere;
+}
+.work summary {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 500px) {
+  .work .card {
+    padding: 14px;
+  }
+  .work table {
+    font-size: 13px;
+  }
+}

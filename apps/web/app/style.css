@@ -1,0 +1,93 @@
+@import "tailwindcss";
+body {
+  background: #f7f8fc;
+  color: #172039;
+  font-family: Arial, sans-serif;
+}
+header {
+  background: white;
+  border-bottom: 1px solid #dee3ec;
+  padding: 20px 0;
+}
+main,
+header > div {
+  width: min(90%, 900px);
+  margin: auto;
+}
+main {
+  padding: clamp(40px, 8vw, 90px) 0;
+}
+strong span,
+summary::marker {
+  color: #5146d7;
+}
+h1 + p,
+footer,
+small,
+summary span,
+dt,
+code {
+  color: #52617a;
+}
+h1 + p {
+  max-width: 650px;
+  line-height: 1.65;
+}
+section {
+  border-radius: 16px;
+  border: 1px solid #dee3ec;
+  background: white;
+}
+details {
+  padding: 0 24px;
+}
+details + details {
+  border-top: 1px solid #dee3ec;
+}
+summary {
+  padding: 23px 0;
+  cursor: pointer;
+}
+summary b {
+  margin-left: 10px;
+}
+summary span {
+  display: block;
+  font-size: 14px;
+  margin: 4px 0 0 26px;
+}
+summary:hover,
+details[open] b {
+  color: #4338ca;
+}
+dt {
+  font-size: 13px;
+}
+dd {
+  font-weight: bold;
+}
+code {
+  padding-bottom: 24px;
+}
+.intro {
+  border-bottom: 1px solid #dce1ee;
+  padding-bottom: 48px;
+  margin-bottom: 40px;
+}
+.intro h1 {
+  line-height: 1.05;
+}
+.intro h1 + p {
+  font-size: 18px;
+  max-width: 560px;
+}
+body {
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+}
+:focus-visible {
+  outline: 3px solid #7367e5;
+  outline-offset: 4px;
+}
+a:hover {
+  text-decoration: underline;
+}
